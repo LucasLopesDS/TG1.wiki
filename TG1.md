@@ -66,3 +66,4 @@
  - Se o sistema não conseguir acessar o banco de dados, uma mensagem de erro é exibida, e o Gerente pode tentar novamente ou entrar em contato com o suporte.
 
 
+![Diagrama de caso de uso](https://github.com/user-attachments/assets/d54d06ea-bab0-4270-b368-ada1489265d2)
